@@ -1,14 +1,72 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello World</title>
-  <link href='/style.css' rel='stylesheet'>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estudo de CSS</title>
+    <link href='/style.css' rel='stylesheet'>
 </head>
 <body>
-  <h1>Hello, world!</h1>
-  <button onclick="console.log('hello');">Press me</button>
-  <script defer type="text/javascript" src="/main.js"></script>
+
+    <header>
+        <h1>Estudo de CSS</h1>
+    </header>
+
+    <main>
+        <section id="regra-cascata">
+            <h2>Regra da Cascata</h2>
+            <p>A regra da cascata no CSS determina a prioridade com que os estilos são aplicados aos elementos. Os estilos inline têm maior prioridade, seguidos pelos estilos internos dentro da tag &lt;style&gt;, e por fim os estilos externos de arquivos CSS. Quando há conflito entre estilos, a última regra lida pelo navegador prevalece, seguindo a cascata.</p>
+        </section>
+
+        <section id="especificidade">
+            <h2>Especificidade</h2>
+            <p>Especificidade é a prioridade que cada seletor CSS tem sobre outro. Seletor por tag tem menor prioridade, seletor por classe possui prioridade média, e seletor por id tem a maior prioridade. Isso determina qual estilo será aplicado quando houver conflitos entre seletores.</p>
+        </section>
+
+        <section id="combinacao-seletores">
+            <h2>Combinação de Seletores</h2>
+            <p>O seletor <code>.primeiro h1</code> seleciona todos os h1 que estão dentro de elementos com a classe <code>primeiro</code>. O seletor <code>.primeira > h1</code> seleciona apenas os h1 que são filhos diretos de elementos com a classe <code>primeira</code>. O seletor <code>.primeira h1 + h1</code> seleciona o h1 que vem imediatamente após outro h1 dentro de <code>.primeira</code>.</p>
+            <img src="atividade de tags/exemplo1.png" alt="Exemplo de combinação de seletores">
+        </section>
+
+        <section id="pseudo-classes">
+            <h2>Pseudo-Classes</h2>
+            <p>A pseudo-classe <code>:first-child</code> seleciona o primeiro filho de um elemento pai. <code>:last-child</code> seleciona o último filho. <code>:nth-child(n)</code> seleciona o enésimo filho de um elemento pai. <code>:nth-of-type(n)</code> seleciona o enésimo filho de um determinado tipo de elemento.</p>
+            <img src="atividade de tags/exemplo2.png" alt="Exemplo de pseudo-classes">
+        </section>
+
+        <section id="display">
+            <h2>Display Inline e Block</h2>
+            <p>Elementos com <code>display: inline</code> ocupam apenas o espaço necessário e não iniciam uma nova linha. Exemplos: <code>span</code>, <code>a</code>, <code>strong</code>. Elementos com <code>display: block</code> ocupam toda a largura disponível e iniciam em nova linha. Exemplos: <code>div</code>, <code>p</code>, <code>h1-h6</code>. Algumas propriedades como <code>width</code>, <code>height</code> e <code>margin-top/margin-bottom</code> funcionam corretamente apenas em elementos block.</p>
+            <img src="atividade de tags/exemplo3.png" alt="Exemplo de display inline e block">
+        </section>
+
+        <section id="margin-padding-border">
+            <h2>Margin, Padding e Border</h2>
+            <p>Margin é o espaço externo do elemento, padding é o espaço interno, e border é a borda do elemento. As propriedades podem ser definidas com shorthand: um valor aplica a todos os lados, dois valores definem vertical e horizontal, três valores definem topo, horizontal e base, e quatro valores definem topo, direita, baixo e esquerda. É possível também usar sufixos como <code>top</code>, <code>bottom</code>, <code>left</code>, <code>right</code>, <code>block</code> e <code>inline</code> para ajustar cada direção.</p>
+            <img src="atividade de tags/exemplo4.png" alt="Exemplo de margin, padding e border">
+        </section>
+
+        <section id="box-sizing">
+            <h2>Box-Sizing</h2>
+            <p>A propriedade <code>box-sizing: border-box</code> faz com que o padding e border sejam incluídos no tamanho total do elemento, evitando que o tamanho real ultrapasse o valor definido em <code>width</code> e <code>height</code>. Isso facilita o controle do layout.</p>
+            <img src="atividade de tags/exemplo5.png" alt="Exemplo de box-sizing border-box">
+        </section>
+    </main>
+
+    <footer>
+        <nav>
+            <ul>
+                <li><a href="#regra-cascata">Regra da Cascata</a></li>
+                <li><a href="#especificidade">Especificidade</a></li>
+                <li><a href="#combinacao-seletores">Combinação de Seletores</a></li>
+                <li><a href="#pseudo-classes">Pseudo-Classes</a></li>
+                <li><a href="#display">Display Inline e Block</a></li>
+                <li><a href="#margin-padding-border">Margin, Padding e Border</a></li>
+                <li><a href="#box-sizing">Box-Sizing</a></li>
+            </ul>
+        </nav>
+    </footer>
+
 </body>
 </html>
